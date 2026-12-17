@@ -78,4 +78,4 @@
 
 К заполненному файлу добавьте одно предложение о задаче и желаемом результате. Например: «Сначала нужно выяснить, почему стало меньше переходов на страницу ремонта. Затем хотим заменить сайт, сохранив важные адреса и запись через форму».
 
-Список важных адресов и период проблемы помогают определить объём поисковой диагностики. Обязательные страницы, материалы и каналы заявок помогают оценить объём разработки. [SEO-аудит Lenaro](https://lenarodigital.com/seo-audit-sajta/) · [Разработка сайтов на WordPress](https://lenarodigital.com/razrabotka-sajtov/)
+Список важных адресов и период проблемы помогают определить объём поисковой диагностики. Обязательные страницы, материалы и каналы заявок помогают оценить объём разработки. [SEO-аудит Lenaro](https://lenarodigital.com/seo-audit-sajta/?utm_source=github&utm_medium=referral&utm_campaign=lenaro_seo_guides&utm_content=brief_seo_audit) · [Разработка сайтов на WordPress](https://lenarodigital.com/razrabotka-sajtov/?utm_source=github&utm_medium=referral&utm_campaign=lenaro_seo_guides&utm_content=brief_development)
